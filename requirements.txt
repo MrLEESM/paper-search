@@ -1,0 +1,9 @@
+streamlit
+sentence-transformers
+pandas
+numpy
+httpx
+pytest
+pytest-asyncio
+openpyxl
+certifi
