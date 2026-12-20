@@ -27,4 +27,4 @@ python -m pytest -q    # 83 passed
 | `src/storage.py` | 저장 |
 | `src/test_all.py` | 테스트 |
 
-2026-2 고급파이썬프로그래밍 기말 프로젝트입니다. 데모 영상: https://youtube.com/shorts/G2SDxrNYfMI
+2026-2 파이썬 프로젝트입니다. 데모 영상: https://youtube.com/shorts/G2SDxrNYfMI
